@@ -7,7 +7,8 @@
       "Bash(composer create-project:*)",
       "Bash(grep -v \"^\\\\s*$\")",
       "Bash(composer require:*)",
-      "Bash(npm install:*)"
+      "Bash(npm install:*)",
+      "Bash(php artisan:*)"
     ]
   }
 }

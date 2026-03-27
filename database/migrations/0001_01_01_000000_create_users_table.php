@@ -18,6 +18,9 @@ return new class extends Migration
             $table->timestamp('email_verified_at')->nullable();
             $table->string('password');
             $table->rememberToken();
+            $table->smallInteger('status')->default(1);
+            $table->string('avatar')->nullable();
+            $table->string('role')->nullable(); // admin, administrador, cashier
             $table->timestamps();
         });
 
